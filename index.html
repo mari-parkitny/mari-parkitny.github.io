@@ -2,404 +2,475 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Marianna Parkitny — Model Portfolio">
-  <title>Marianna Parkitny | Model Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Marianna Parkitny — Model Portfolio">
+<title>Marianna Parkitny | Model Portfolio</title>
 
-  <style>
-    :root {
-      --ivory: #F8F6F0;
-      --ink: #20201E;
-      --muted: #77746E;
-      --placeholder: #E8E6DF;
-    }
+<style>
+:root {
+  --ivory: #F8F6F0;
+  --ink: #20201E;
+  --muted: #77746E;
+  --placeholder: #E8E6DF;
+  --line: #DCD9D1;
+}
 
-    * {
-      box-sizing: border-box;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      margin: 0;
-      background: var(--ivory);
-      color: var(--ink);
-      font-family: Arial, Helvetica, sans-serif;
-    }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
 
-    header {
-      min-height: 78px;
-      padding: 22px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #DCDAD3;
-      position: sticky;
-      top: 0;
-      background: var(--ivory);
-      z-index: 10;
-    }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-    .brand {
-      font-size: 19px;
-      font-weight: 600;
-      letter-spacing: 3px;
-      white-space: nowrap;
-    }
+header {
+  min-height: 78px;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  background: var(--ivory);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
 
-    nav {
-      display: flex;
-      gap: 22px;
-    }
+.logo {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
 
-    nav a {
-      color: var(--ink);
-      text-decoration: none;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
+nav {
+  display: flex;
+  gap: 27px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 
-    section {
-      scroll-margin-top: 90px;
-    }
+nav a:hover {
+  opacity: 0.55;
+}
 
-    .intro {
-      padding: 0 5% 90px;
-      text-align: center;
-    }
+.hero {
+  padding: 0 5%;
+}
 
-    .hero-photo {
-      width: 100%;
-      height: 75vh;
-      min-height: 480px;
-      max-height: 850px;
-      background: var(--placeholder);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-size: 13px;
-      letter-spacing: 4px;
-    }
+.hero-image {
+  width: 100%;
+  height: 75vh;
+  min-height: 480px;
+  max-height: 850px;
+  background: var(--placeholder);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  letter-spacing: 5px;
+  font-size: 15px;
+}
 
-    .intro-label {
-      margin-top: 28px;
-      font-size: 15px;
-      letter-spacing: 4px;
-      color: var(--muted);
-    }
+.hero-caption {
+  text-align: center;
+  padding: 48px 15px 70px;
+  font-size: 27px;
+  letter-spacing: 8px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
 
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(48px, 8vw, 100px);
-      line-height: 1.02;
-      font-weight: 400;
-      margin: 90px auto 22px;
-      max-width: 1000px;
-      text-align: center;
-    }
+.intro {
+  text-align: center;
+  padding: 35px 20px 110px;
+}
 
-    .intro-subtitle {
-      color: var(--muted);
-      font-size: 13px;
-      letter-spacing: 4px;
-    }
+.intro h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(52px, 8vw, 100px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0;
+}
 
-    .portfolio {
-      padding: 35px 5% 110px;
-    }
+.portfolio {
+  padding: 0 5% 110px;
+}
 
-    .section-heading {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(42px, 6vw, 68px);
-      font-weight: 400;
-      margin: 0 0 55px;
-    }
+.section-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(45px, 7vw, 76px);
+  font-weight: 400;
+  margin: 0 0 85px;
+}
 
-    .gallery {
-      display: flex;
-      flex-direction: column;
-      gap: 30px;
-    }
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
 
-    .photo {
-      background: var(--placeholder);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: var(--muted);
-      letter-spacing: 4px;
-      font-size: 13px;
-      width: 100%;
-    }
+.photo {
+  width: 100%;
+  background: var(--placeholder);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  letter-spacing: 5px;
+  font-size: 15px;
+}
 
-    .photo-large {
-      aspect-ratio: 4 / 5;
-    }
+.photo-large {
+  height: 75vw;
+  max-height: 850px;
+  min-height: 400px;
+}
 
-    .photo-horizontal {
-      aspect-ratio: 16 / 9;
-    }
+.photo-wide {
+  height: 48vw;
+  max-height: 560px;
+  min-height: 280px;
+}
 
-    .photo-pair {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-    }
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
 
-    .photo-pair .photo {
-      aspect-ratio: 4 / 5;
-    }
+.photo-pair .photo {
+  height: 48vw;
+  max-height: 560px;
+  min-height: 260px;
+}
 
-    .about {
-      padding: 100px 8% 120px;
-      border-top: 1px solid #DCDAD3;
-    }
+.about {
+  border-top: 1px solid var(--line);
+  padding: 110px 8% 120px;
+}
 
-    .about h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(48px, 7vw, 76px);
-      font-weight: 400;
-      margin: 0 0 45px;
-    }
+.about-inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
 
-    .about-description {
-      max-width: 680px;
-      color: var(--muted);
-      font-size: 20px;
-      line-height: 1.8;
-      margin-bottom: 75px;
-    }
+.about h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(52px, 8vw, 88px);
+  margin: 0 0 55px;
+}
 
-    .measurements {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 55px 35px;
-      max-width: 650px;
-      margin: 0 auto;
-      text-align: center;
-    }
+.about-description {
+  color: var(--muted);
+  font-size: 23px;
+  line-height: 1.7;
+  max-width: 680px;
+  margin-bottom: 75px;
+}
 
-    .measurement-label {
-      font-size: 15px;
-      letter-spacing: 3px;
-      color: var(--muted);
-      margin-bottom: 15px;
-    }
+.measurements {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
 
-    .measurement-value {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 27px;
-      font-weight: 400;
-    }
+.measurement {
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--line);
+}
 
-    .contact {
-      padding: 110px 5%;
-      border-top: 1px solid #DCDAD3;
-      text-align: center;
-    }
+.measurement-label {
+  display: block;
+  color: var(--muted);
+  font-size: 18px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
 
-    .contact h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(48px, 7vw, 76px);
-      font-weight: 400;
-      line-height: 1.1;
-      margin: 0 0 40px;
-    }
+.measurement-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+}
 
-    .contact-link {
-      display: inline-block;
-      font-size: 13px;
-      letter-spacing: 3px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--ink);
-      color: var(--ink);
-      text-decoration: none;
-    }
+.measurement-unit {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  margin-left: 5px;
+}
 
-    footer {
-      border-top: 1px solid #DCDAD3;
-      padding: 28px 5%;
-      display: flex;
-      justify-content: space-between;
-      color: var(--muted);
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
+.contact {
+  border-top: 1px solid var(--line);
+  margin-top: 100px;
+  padding-top: 70px;
+}
 
-    @media (max-width: 600px) {
-      header {
-        padding: 20px 5%;
-        min-height: 72px;
-      }
+.contact h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 45px;
+  font-weight: 400;
+  margin: 0 0 35px;
+}
 
-      .brand {
-        font-size: 16px;
-        letter-spacing: 2px;
-      }
+.contact-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
 
-      nav {
-        gap: 13px;
-      }
+.contact-label {
+  color: var(--muted);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
 
-      nav a {
-        font-size: 10px;
-        letter-spacing: 1px;
-      }
+.contact-value {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
 
-      .intro {
-        padding-bottom: 65px;
-      }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 5%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 
-      .hero-photo {
-        height: 68vh;
-        min-height: 420px;
-      }
+@media (max-width: 600px) {
+  header {
+    padding: 20px 5%;
+    gap: 12px;
+  }
 
-      h1 {
-        margin-top: 75px;
-      }
+  .logo {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
 
-      .portfolio {
-        padding-top: 20px;
-      }
+  nav {
+    gap: 13px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
 
-      .gallery {
-        gap: 22px;
-      }
+  .hero-image {
+    height: 72vh;
+    min-height: 420px;
+  }
 
-      .photo-pair {
-        gap: 12px;
-      }
+  .hero-caption {
+    font-size: 22px;
+    letter-spacing: 6px;
+    padding: 42px 10px 60px;
+  }
 
-      .about {
-        padding: 75px 7% 90px;
-      }
+  .intro {
+    padding-bottom: 85px;
+  }
 
-      .about-description {
-        font-size: 17px;
-        margin-bottom: 60px;
-      }
+  .portfolio {
+    padding-bottom: 85px;
+  }
 
-      .measurements {
-        gap: 45px 15px;
-      }
+  .section-title {
+    margin-bottom: 55px;
+  }
 
-      .measurement-label {
-        font-size: 13px;
-      }
+  .gallery {
+    gap: 24px;
+  }
 
-      .measurement-value {
-        font-size: 25px;
-      }
+  .photo-pair {
+    gap: 14px;
+  }
 
-      footer {
-        font-size: 10px;
-        letter-spacing: 1px;
-      }
-    }
-  </style>
+  .photo-pair .photo {
+    min-height: 210px;
+  }
+
+  .about {
+    padding: 80px 7% 90px;
+  }
+
+  .about-description {
+    font-size: 19px;
+  }
+
+  .measurement-label {
+    font-size: 17px;
+  }
+
+  .measurement-value {
+    font-size: 34px;
+  }
+
+  .contact h3 {
+    font-size: 38px;
+  }
+
+  footer {
+    flex-direction: column;
+    font-size: 10px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="brand">MARI PORTFOLIO</div>
-    <nav>
-      <a href="#portfolio">PORTFOLIO</a>
-      <a href="#about">ABOUT</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-  </header>
+<header>
+  <a class="logo" href="#top">MARI</a>
 
-  <main>
-    <section class="intro">
-      <div class="hero-photo">HERO IMAGE — TO BE ADDED</div>
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-      <div class="intro-label">MODEL PORTFOLIO</div>
+<main id="top">
 
-      <h1>Marianna Parkitny</h1>
+  <section class="hero">
+    <div class="hero-image">
+      HERO IMAGE — TO BE ADDED
+    </div>
 
-      <div class="intro-subtitle">MODEL</div>
-    </section>
+    <div class="hero-caption">
+      Model Portfolio
+    </div>
+  </section>
 
-    <section class="portfolio" id="portfolio">
-      <h2 class="section-heading">Selected works</h2>
+  <section class="intro">
+    <h1>Marianna<br>Parkitny</h1>
+  </section>
 
-      <div class="gallery">
-        <div class="photo photo-large">PHOTO 01</div>
+  <section class="portfolio" id="portfolio">
+    <h2 class="section-title">Selected works</h2>
 
-        <div class="photo-pair">
-          <div class="photo">PHOTO 02</div>
-          <div class="photo">PHOTO 03</div>
-        </div>
+    <div class="gallery">
+      <div class="photo photo-large">PHOTO 01</div>
 
-        <div class="photo photo-horizontal">PHOTO 04</div>
-
-        <div class="photo photo-large">PHOTO 05</div>
-
-        <div class="photo-pair">
-          <div class="photo">PHOTO 06</div>
-          <div class="photo">PHOTO 07</div>
-        </div>
-
-        <div class="photo photo-large">PHOTO 08</div>
-
-        <div class="photo photo-horizontal">PHOTO 09</div>
-
-        <div class="photo photo-large">PHOTO 10</div>
+      <div class="photo-pair">
+        <div class="photo">PHOTO 02</div>
+        <div class="photo">PHOTO 03</div>
       </div>
-    </section>
 
-    <section class="about" id="about">
+      <div class="photo photo-wide">PHOTO 04</div>
+      <div class="photo photo-large">PHOTO 05</div>
+
+      <div class="photo-pair">
+        <div class="photo">PHOTO 06</div>
+        <div class="photo">PHOTO 07</div>
+      </div>
+
+      <div class="photo photo-large">PHOTO 08</div>
+      <div class="photo photo-wide">PHOTO 09</div>
+      <div class="photo photo-large">PHOTO 10</div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
       <h2>About me</h2>
 
       <p class="about-description">
-        Model based in Wrocław, Poland. Available for selected projects,
+        Model based in Wrocław, Poland.<br>
+        Available for selected projects,
         photoshoots and creative collaborations.
       </p>
 
       <div class="measurements">
-        <div>
-          <div class="measurement-label">HEIGHT</div>
-          <div class="measurement-value">— CM</div>
+
+        <div class="measurement">
+          <span class="measurement-label">Height</span>
+          <span class="measurement-value">—</span>
+          <span class="measurement-unit">cm / ft in</span>
         </div>
 
-        <div>
-          <div class="measurement-label">BUST</div>
-          <div class="measurement-value">— CM</div>
+        <div class="measurement">
+          <span class="measurement-label">Bust</span>
+          <span class="measurement-value">—</span>
+          <span class="measurement-unit">cm / in</span>
         </div>
 
-        <div>
-          <div class="measurement-label">WAIST</div>
-          <div class="measurement-value">— CM</div>
+        <div class="measurement">
+          <span class="measurement-label">Waist</span>
+          <span class="measurement-value">—</span>
+          <span class="measurement-unit">cm / in</span>
         </div>
 
-        <div>
-          <div class="measurement-label">HIPS</div>
-          <div class="measurement-value">— CM</div>
+        <div class="measurement">
+          <span class="measurement-label">Hips</span>
+          <span class="measurement-value">—</span>
+          <span class="measurement-unit">cm / in</span>
         </div>
 
-        <div>
-          <div class="measurement-label">SHOE SIZE</div>
-          <div class="measurement-value">—</div>
+        <div class="measurement">
+          <span class="measurement-label">Shoe size</span>
+          <span class="measurement-value">—</span>
+          <span class="measurement-unit">EU / US</span>
+        </div>
+
+      </div>
+
+      <div class="contact" id="contact">
+        <h3>Get in touch</h3>
+
+        <div class="contact-line">
+          <span class="contact-label">Email</span>
+          <a class="contact-value" href="mailto:your@email.com">
+            your@email.com
+          </a>
+        </div>
+
+        <div class="contact-line">
+          <span class="contact-label">Instagram</span>
+          <a class="contact-value" href="https://instagram.com/yourusername">
+            @yourusername
+          </a>
         </div>
       </div>
-    </section>
 
-    <section class="contact" id="contact">
-      <h2>Let's work<br>together.</h2>
-      <a class="contact-link" href="mailto:your@email.com">GET IN TOUCH</a>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer>
-    <span>© 2026 MARIANNA PARKITNY</span>
-    <span>MODEL PORTFOLIO</span>
-  </footer>
+</main>
+
+<footer>
+  <span>© 2026 Marianna Parkitny</span>
+  <span>Model Portfolio</span>
+</footer>
 
 </body>
 </html>

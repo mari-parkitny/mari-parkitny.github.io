@@ -395,6 +395,29 @@
         letter-spacing: 3px;
       }
     }
+
+    /* Poprawione proporcje galerii na telefonie */
+    @media (max-width: 600px) {
+      .gallery {
+        gap: 18px;
+        align-items: start;
+      }
+
+      .photo,
+      .photo.wide,
+      .photo.tall,
+      .photo.medium {
+        min-height: 0;
+        height: auto;
+        display: block;
+      }
+
+      .photo img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+    }
   </style>
 </head>
 
@@ -468,14 +491,14 @@
       </div>
 
       <div class="photo wide">
-        <img src="photo-08.jpg"
-             alt="Black dress and flowing hair on a city terrace"
+        <img src="photo-09.jpg"
+             alt="Portrait with dramatic sunlight"
              loading="lazy">
       </div>
 
       <div class="photo medium">
-        <img src="photo-09.jpg"
-             alt="Portrait with dramatic sunlight"
+        <img src="photo-08.jpg"
+             alt="Black dress and flowing hair on a city terrace"
              loading="lazy">
       </div>
 

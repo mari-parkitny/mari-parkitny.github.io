@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mari Parkitny — Model Portfolio">
+  <title>Mari Parkitny | Model</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #fff;
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      padding: 30px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-size: 19px;
+      letter-spacing: 2px;
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a, footer a {
+      color: #171717;
+      text-decoration: none;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      padding: 85px 5% 55px;
+    }
+
+    .intro h1 {
+      font-size: clamp(42px, 9vw, 105px);
+      font-weight: 400;
+      letter-spacing: -5px;
+      line-height: 0.95;
+    }
+
+    .intro p {
+      margin-top: 20px;
+      font-size: 12px;
+      letter-spacing: 3px;
+      color: #777;
+    }
+
+    .gallery {
+      padding: 0 5%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .photo {
+      background-color: #e9e7e4;
+      background-size: cover;
+      background-position: center;
+      aspect-ratio: 3 / 4;
+    }
+
+    .photo:first-child {
+      grid-column: span 2;
+      aspect-ratio: 16 / 10;
+    }
+
+    .about {
+      padding: 110px 5%;
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .about h2 {
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 400;
+    }
+
+    .about p {
+      max-width: 430px;
+      font-size: 15px;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .contact {
+      padding: 100px 5%;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: clamp(35px, 7vw, 70px);
+      font-weight: 400;
+      letter-spacing: -2px;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 25px;
+      color: #171717;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-decoration: none;
+      border-bottom: 1px solid #171717;
+      padding-bottom: 7px;
+    }
+
+    footer {
+      padding: 25px 5%;
+      border-top: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      color: #888;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 22px 5%;
+      }
+
+      nav {
+        gap: 13px;
+      }
+
+      nav a {
+        font-size: 9px;
+      }
+
+      .intro {
+        padding-top: 65px;
+      }
+
+      .intro h1 {
+        letter-spacing: -2px;
+      }
+
+      .gallery {
+        gap: 9px;
+      }
+
+      .about {
+        flex-direction: column;
+        padding: 70px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MARI PARKITNY</div>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Mari<br>Parkitny.</h1>
+      <p>MODEL PORTFOLIO</p>
+    </section>
+
+    <section class="gallery" id="portfolio">
+      <div class="photo" style="background-image:url('images/photo-01.jpg')"></div>
+      <div class="photo" style="background-image:url('images/photo-02.jpg')"></div>
+      <div class="photo" style="background-image:url('images/photo-03.jpg')"></div>
+      <div class="photo" style="background-image:url('images/photo-04.jpg')"></div>
+      <div class="photo" style="background-image:url('images/photo-05.jpg')"></div>
+    </section>
+
+    <section class="about">
+      <h2>ABOUT</h2>
+      <p>
+        Model based in Wrocław, Poland.
+        Available for selected projects and collaborations.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let's work together.</h2>
+      <a href="https://instagram.com/TWOJ_LOGIN">
+        GET IN TOUCH
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 MARI PARKITNY</span>
+    <span>MODEL PORTFOLIO</span>
+  </footer>
+
+</body>
+</html>

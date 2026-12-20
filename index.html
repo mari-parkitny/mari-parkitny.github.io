@@ -77,6 +77,15 @@
       font-size: 15px;
       letter-spacing: 5px;
       text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 36%;
     }
 
     .intro {
@@ -118,6 +127,14 @@
       font-size: 15px;
       letter-spacing: 5px;
       min-height: 480px;
+      overflow: hidden;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
     }
 
     .photo.wide {
@@ -194,7 +211,6 @@
       margin-left: 5px;
     }
 
-    /* SHOE SIZE centered beneath both columns */
     .measurement:last-child {
       grid-column: 1 / -1;
       justify-self: center;
@@ -394,7 +410,11 @@
   </header>
 
   <section class="hero">
-    <div class="hero-image">HERO IMAGE — TO BE ADDED</div>
+    <div class="hero-image">
+      <img src="hero.jpg"
+           alt="Marianna Parkitny — beauty portrait"
+           fetchpriority="high">
+    </div>
   </section>
 
   <section class="intro">
@@ -404,16 +424,61 @@
 
   <section class="portfolio" id="portfolio">
     <div class="gallery">
-      <div class="photo wide">PHOTO 01</div>
-      <div class="photo tall">PHOTO 02</div>
-      <div class="photo tall">PHOTO 03</div>
-      <div class="photo medium">PHOTO 04</div>
-      <div class="photo wide">PHOTO 05</div>
-      <div class="photo tall">PHOTO 06</div>
-      <div class="photo tall">PHOTO 07</div>
-      <div class="photo wide">PHOTO 08</div>
-      <div class="photo medium">PHOTO 09</div>
-      <div class="photo wide">PHOTO 10</div>
+
+      <div class="photo wide">
+        <img src="photo-01.jpg"
+             alt="Red editorial with gift boxes"
+             loading="lazy">
+      </div>
+
+      <div class="photo tall">
+        <img src="photo-02.jpg"
+             alt="Office fashion portrait"
+             loading="lazy">
+      </div>
+
+      <div class="photo tall">
+        <img src="photo-03.jpg"
+             alt="Portrait with floral wreath in greenery"
+             loading="lazy">
+      </div>
+
+      <div class="photo medium">
+        <img src="photo-04.jpg"
+             alt="Minimalist beige studio portrait on a chair"
+             loading="lazy">
+      </div>
+
+      <div class="photo wide">
+        <img src="photo-05.jpg"
+             alt="Black and white editorial at a reflective table"
+             loading="lazy">
+      </div>
+
+      <div class="photo tall">
+        <img src="photo-06.jpg"
+             alt="Red editorial with silver mask"
+             loading="lazy">
+      </div>
+
+      <div class="photo tall">
+        <img src="photo-07.jpg"
+             alt="Fashion portrait in leather jacket"
+             loading="lazy">
+      </div>
+
+      <div class="photo wide">
+        <img src="photo-08.jpg"
+             alt="Black dress and flowing hair on a city terrace"
+             loading="lazy">
+      </div>
+
+      <div class="photo medium">
+        <img src="photo-09.jpg"
+             alt="Portrait with dramatic sunlight"
+             loading="lazy">
+      </div>
+
     </div>
   </section>
 

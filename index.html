@@ -260,6 +260,7 @@
     /* MOBILE */
 
     @media (max-width: 600px) {
+
       header {
         height: 85px;
         padding: 0 5%;
@@ -326,37 +327,54 @@
         min-height: 340px;
       }
 
+      /* ABOUT */
+
       .about {
-        padding: 75px 7% 85px;
+        padding: 75px 7% 65px;
       }
 
       .about h2,
       .contact h2 {
         font-size: 42px;
-        margin-bottom: 55px;
+        margin-bottom: 35px;
         white-space: nowrap;
       }
 
       .about-description {
-        font-size: 19px;
-        margin-bottom: 75px;
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 32px;
       }
 
+      /* TWO-COLUMN MEASUREMENTS */
+
       .measurements {
-        gap: 38px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 12px;
+        row-gap: 22px;
+        align-items: center;
+      }
+
+      .measurement {
+        width: 100%;
+        padding: 0;
+        text-align: center;
       }
 
       .measurement-label {
-        font-size: 17px;
-        letter-spacing: 5px;
+        font-size: 13px;
+        letter-spacing: 3px;
+        margin-bottom: 7px;
       }
 
       .measurement-value {
-        font-size: 32px;
+        font-size: 27px;
       }
 
       .measurement-unit {
-        font-size: 11px;
+        font-size: 9px;
+        letter-spacing: 2px;
       }
 
       .contact {

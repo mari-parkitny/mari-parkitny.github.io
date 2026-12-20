@@ -73,10 +73,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #898782;
-      font-size: 15px;
-      letter-spacing: 5px;
-      text-align: center;
       overflow: hidden;
     }
 
@@ -114,41 +110,45 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 45px;
+      align-items: start;
     }
 
     .photo {
       background: #eae7e2;
-      color: #898782;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      letter-spacing: 5px;
-      min-height: 480px;
+      min-width: 0;
       overflow: hidden;
     }
 
     .photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .photo.wide,
+    .photo.medium {
+      grid-column: 1 / -1;
+    }
+
+    /* Równa para portretów */
+    .photo.pair {
+      aspect-ratio: 3 / 4;
+    }
+
+    .photo.pair img {
       width: 100%;
       height: 100%;
-      display: block;
       object-fit: cover;
     }
 
-    .photo.wide {
-      grid-column: 1 / -1;
-      min-height: 590px;
-    }
-
-    .photo.tall {
-      min-height: 500px;
-    }
-
-    .photo.medium {
-      grid-column: 1 / -1;
-      min-height: 520px;
+    /* Pozostałe fotografie zachowują swoje proporcje */
+    .photo.wide img,
+    .photo.medium img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
     }
 
     .about {
@@ -284,8 +284,6 @@
       .hero-image {
         height: 72vh;
         min-height: 420px;
-        font-size: 12px;
-        letter-spacing: 4px;
       }
 
       .intro {
@@ -307,25 +305,32 @@
       }
 
       .gallery {
-        gap: 28px;
+        gap: 18px;
       }
 
-      .photo {
-        min-height: 260px;
-        font-size: 12px;
-        letter-spacing: 3px;
+      /* Zdjęcia w parach mają identyczne proporcje */
+      .photo.pair {
+        aspect-ratio: 3 / 4;
       }
 
-      .photo.wide {
-        min-height: 390px;
+      .photo.pair img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
       }
 
-      .photo.tall {
-        min-height: 330px;
-      }
-
+      /* Duże zdjęcia bez wymuszonej wysokości */
+      .photo.wide,
       .photo.medium {
-        min-height: 350px;
+        height: auto;
+        min-height: 0;
+      }
+
+      .photo.wide img,
+      .photo.medium img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
       }
 
       .about {
@@ -395,29 +400,6 @@
         letter-spacing: 3px;
       }
     }
-
-    /* Poprawione proporcje galerii na telefonie */
-    @media (max-width: 600px) {
-      .gallery {
-        gap: 18px;
-        align-items: start;
-      }
-
-      .photo,
-      .photo.wide,
-      .photo.tall,
-      .photo.medium {
-        min-height: 0;
-        height: auto;
-        display: block;
-      }
-
-      .photo img {
-        width: 100%;
-        height: auto;
-        object-fit: contain;
-      }
-    }
   </style>
 </head>
 
@@ -434,9 +416,11 @@
 
   <section class="hero">
     <div class="hero-image">
-      <img src="hero.jpg"
-           alt="Marianna Parkitny — beauty portrait"
-           fetchpriority="high">
+      <img
+        src="hero.jpg"
+        alt="Marianna Parkitny — beauty portrait"
+        fetchpriority="high"
+      >
     </div>
   </section>
 
@@ -448,58 +432,85 @@
   <section class="portfolio" id="portfolio">
     <div class="gallery">
 
+      <!-- 01: Red editorial -->
       <div class="photo wide">
-        <img src="photo-01.jpg"
-             alt="Red editorial with gift boxes"
-             loading="lazy">
+        <img
+          src="photo-01.jpg"
+          alt="Red editorial with gift boxes"
+          loading="lazy"
+        >
       </div>
 
-      <div class="photo tall">
-        <img src="photo-02.jpg"
-             alt="Office fashion portrait"
-             loading="lazy">
+      <!-- 02: Office editorial -->
+      <div class="photo pair">
+        <img
+          src="photo-02.jpg"
+          alt="Office fashion portrait"
+          loading="lazy"
+        >
       </div>
 
-      <div class="photo tall">
-        <img src="photo-03.jpg"
-             alt="Portrait with floral wreath in greenery"
-             loading="lazy">
+      <!-- 03: Green editorial -->
+      <div class="photo pair">
+        <img
+          src="photo-03.jpg"
+          alt="Portrait with floral wreath in greenery"
+          loading="lazy"
+        >
       </div>
 
+      <!-- 04: Beige studio chair -->
       <div class="photo medium">
-        <img src="photo-04.jpg"
-             alt="Minimalist beige studio portrait on a chair"
-             loading="lazy">
+        <img
+          src="photo-04.jpg"
+          alt="Minimalist beige studio portrait on a chair"
+          loading="lazy"
+        >
       </div>
 
+      <!-- 05: Black and white -->
       <div class="photo wide">
-        <img src="photo-05.jpg"
-             alt="Black and white editorial at a reflective table"
-             loading="lazy">
+        <img
+          src="photo-05.jpg"
+          alt="Black and white editorial at a reflective table"
+          loading="lazy"
+        >
       </div>
 
-      <div class="photo tall">
-        <img src="photo-06.jpg"
-             alt="Red editorial with silver mask"
-             loading="lazy">
+      <!-- 06: Warm cinematic portrait -->
+      <div class="photo pair">
+        <img
+          src="photo-09.jpg"
+          alt="Portrait with dramatic sunlight"
+          loading="lazy"
+        >
       </div>
 
-      <div class="photo tall">
-        <img src="photo-07.jpg"
-             alt="Fashion portrait in leather jacket"
-             loading="lazy">
+      <!-- 07: Leather jacket -->
+      <div class="photo pair">
+        <img
+          src="photo-07.jpg"
+          alt="Fashion portrait in leather jacket"
+          loading="lazy"
+        >
       </div>
 
+      <!-- 08: Red mask editorial -->
       <div class="photo wide">
-        <img src="photo-09.jpg"
-             alt="Portrait with dramatic sunlight"
-             loading="lazy">
+        <img
+          src="photo-06.jpg"
+          alt="Red editorial with silver mask"
+          loading="lazy"
+        >
       </div>
 
+      <!-- 09: Balcony — final photograph -->
       <div class="photo medium">
-        <img src="photo-08.jpg"
-             alt="Black dress and flowing hair on a city terrace"
-             loading="lazy">
+        <img
+          src="photo-08.jpg"
+          alt="Black dress and flowing hair on a city terrace"
+          loading="lazy"
+        >
       </div>
 
     </div>
@@ -563,19 +574,27 @@
     <h2>Get in touch</h2>
 
     <div class="contact-details">
+
       <div class="contact-line">
         <span class="contact-label">EMAIL</span>
-        <a class="contact-value" href="mailto:your@email.com">
+        <a
+          class="contact-value"
+          href="mailto:your@email.com"
+        >
           your@email.com
         </a>
       </div>
 
       <div class="contact-line">
         <span class="contact-label">INSTAGRAM</span>
-        <a class="contact-value" href="https://instagram.com/yourusername">
+        <a
+          class="contact-value"
+          href="https://instagram.com/yourusername"
+        >
           @yourusername
         </a>
       </div>
+
     </div>
   </section>
 

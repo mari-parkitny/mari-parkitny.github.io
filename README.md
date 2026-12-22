@@ -1,1 +1,1 @@
-# mari-parkitny.github.io
+# mari-portfolio.github.io
